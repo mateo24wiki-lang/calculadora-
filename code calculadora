@@ -1,0 +1,10 @@
+message = "Bill Split Calculator"
+print(message)
+cuenta = float(input())
+propina = float(input())
+tip_propina = (propina / 100) * cuenta
+tatojose = tip_propina + cuenta
+print(f"Total (including tip): ${tatojose}")
+number_person = int(input())
+tato = tatojose / number_person
+print(f"Each person pays: ${tato}")
